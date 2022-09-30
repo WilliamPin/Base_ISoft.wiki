@@ -1,9 +1,9 @@
 ## Listado de Casos de uso
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01) | Crear articulo.   | Alta |
-| [CU02](CU02) | Amnistia.   | Alta |
-| [CU03](CU03) | Crear Cliente.   | Alta |
-| [CU04](CU04) | Ingreso de valores.   | Alta |
-| [CU05](CU05) | Artículos para venta.   | Alta |
-| [CU06](CU06) | Informes.   | Alta |
+| [CU01](CU01) | Crear articulo.   |<ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul>|
+| [CU02](CU02) | Amnistia.   | <ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul>|
+| [CU03](CU03) | Crear Cliente.   | <ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul>|
+| [CU04](CU04) | Ingreso de valores.   | <ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul> |
+| [CU05](CU05) | Artículos para venta.   | <ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul>|
+| [CU06](CU06) | Informes.   | <ul><li>- [x] Alta</li><li>- [ ] Media</li><li>- [ ] Baja</li></ul> |
