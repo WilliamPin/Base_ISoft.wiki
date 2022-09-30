@@ -1,0 +1,9 @@
+## Listado de Casos de uso
+| Código| Nombre corto | Prioridad | 
+|-------------------------|---------------|-------------------------|
+| [CU01](CU01) | Crear articulo.   | Alta |
+| [CU02](CU02) | Amnistia.   | Alta |
+| [CU03](CU03) | Crear Cliente.   | Alta |
+| [CU04](CU04) | Ingreso de valores.   | Alta |
+| [CU05](CU05) | Artículos para venta.   | Alta |
+| [CU06](CU06) | Informes.   | Alta |
