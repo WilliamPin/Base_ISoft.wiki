@@ -1,2 +1,2 @@
 ## a
-[Planeación](1. Planeación)
+[Planeación](Planeación)
