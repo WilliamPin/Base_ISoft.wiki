@@ -1,3 +1,5 @@
+[ ↞Volver](listado_de_casos_de_uso)
+
 ## REQUERIMIENTOS
 [Requerimientos](Requerimientos)
 
