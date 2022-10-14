@@ -12,5 +12,3 @@
 ## DIAGRAMA DE CASOS DE USO
 [Diagrama de Casos de Uso](Diagrama_de_casos_de_uso)
 
-## DIAGRAMA CONCEPTUAL
-[Diagrama Conceptual](Diagrama_conceptual)
