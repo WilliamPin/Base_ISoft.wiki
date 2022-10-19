@@ -4,4 +4,3 @@
 | Diagrama Conceptual|
 |--|
 |![mockup](https://github.com/WilliamPin/Base_ISoft/blob/main/Diagrama_conceptual.png)|
-git rebase
