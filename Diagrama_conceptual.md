@@ -1,4 +1,4 @@
-[ ↞Volver](Análisis)
+[ ↞Volver](Diseño)
 
 ## Diagrama Conceptual
 | Diagrama Conceptual|
