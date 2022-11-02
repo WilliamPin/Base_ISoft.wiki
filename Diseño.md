@@ -4,7 +4,7 @@
 [Diagrama Conceptual](Diagrama_conceptual)
 
 ## DIAGRAMA DE CLASES 
-[Diagrama Conceptual](Diagrama_conceptual)
+[Diagrama de Clases](Diagrama_de_Clases)
 
 ## DIAGRAMA DE SECUENCIAS
 [Diagrama Conceptual](Diagrama_conceptual)
