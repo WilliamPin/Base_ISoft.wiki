@@ -7,7 +7,7 @@
 [Diagrama de Clases](Diagrama_de_Clases)
 
 ## DIAGRAMA DE SECUENCIAS
-[Diagrama Conceptual](Diagrama_conceptual)
+[Diagrama Conceptual](Diagrama_de_secuencias)
 
 ## DISEÑO DE BASES DE DATOS
 [Diagrama Conceptual](Diagrama_conceptual)
