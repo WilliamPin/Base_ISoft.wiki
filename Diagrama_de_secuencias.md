@@ -6,4 +6,5 @@
 
 
 |CU01|![mockup](https://github.com/WilliamPin/Base_ISoft/blob/main/secuenciacu01.jpg)|
+|CU02|![mockup](https://github.com/WilliamPin/Base_ISoft/blob/main/secuenciacu02.jpg)|
 |--|--|
