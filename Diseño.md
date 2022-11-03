@@ -10,4 +10,4 @@
 [Diagrama de Secuencias](Diagrama_de_Secuencias)
 
 ## DISEÑO DE BASES DE DATOS
-[Diagrama Conceptual](Diagrama_conceptual)
+[Diagrama de Bases de Datos](Diagrama_Bases_de_Datos)
