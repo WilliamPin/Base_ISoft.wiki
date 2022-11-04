@@ -8,11 +8,13 @@
 | Desarrollador| Cliente |
 |--|--|
 | William Orlando Pinzón Castañeda| Cristian Felipe Marin Benavides|
+***
 
 | Base| Versión| CONTACTO DESARROLLADOR|
 |--|--|--|
 | JDK| 1.8 en adelante| Correo: wpinzonc1@ucentral.edu.co|
 | Spring Boot| | Telefono: 3212062572|
+***
 
 | COLOMBIA - BOGOTÁ |
 |--|
