@@ -1,8 +1,10 @@
 ## HOME
 [Descripción](Descripción)
 
-## FASE UNO
+**## Planeación**
 [Planeación](Planeación)
+
+***
 
 ## FASE DOS
 [Análisis](Análisis)
