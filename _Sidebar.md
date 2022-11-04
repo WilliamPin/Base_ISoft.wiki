@@ -2,18 +2,23 @@
 [Descripción](Descripción)
 
 **## Planeación**
+
 [Planeación](Planeación)
 
 ***
 
-## FASE DOS
+**Análisis**
+
 [Análisis](Análisis)
 
-## FASE TRES
+**Diseño**
+
 [Diseño](Diseño)
 
-## FASE CUATRO
+**Construción**
+
 [Construción](Construcion)
 
-## FASE Implementación
+**Implementación**
+
 [Implementación](Implementacion)
