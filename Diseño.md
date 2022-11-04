@@ -1,4 +1,4 @@
-[ ↞Volver](listado_de_casos_de_uso)
+[ ↞Volver](Home)
 
 ## DIAGRAMA CONCEPTUAL
 [Diagrama Conceptual](Diagrama_conceptual)
