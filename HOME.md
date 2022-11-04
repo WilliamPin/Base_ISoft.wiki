@@ -12,3 +12,14 @@
 | JDK| 1.8 en adelante|
 | Spring Boot| |
 
+| CONTACTO DESARROLLADOR |
+|--|
+
+| CORREO:|wpinzonc1@ucentral.edu.co|
+|--|--|
+| TELEFONO:|3212062572|
+
+| COLOMBIA - BOGOTÁ |
+|--|
+
+
