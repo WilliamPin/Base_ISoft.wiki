@@ -3,23 +3,23 @@
 [Descripción](Descripción)
 ***
 
-**Planeación**
+**FASE UNO**
 
 [Planeación](Planeación)
 
 ***
 
-**Análisis**
+**FASE DOS**
 
 [Análisis](Análisis)
 ***
 
-**Diseño**
+**FASE TRES**
 
 [Diseño](Diseño)
 ***
 
-**Construción**
+**FASE CUATRO**
 
 [Construción](Construcion)
 ***
