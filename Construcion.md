@@ -1,14 +1,14 @@
 [ ↞Volver](Home)
 
 ## CODIFICACIÓN
-[Requerimientos](Requerimientos)
+[Codificacion](Codificacion)
 ***
 
 ## RECOLECCIÓN DE DATOS
-[Diagrama de Casos de Uso](Diagrama_de_casos_de_uso)
+[Recoleccion de Datos](Recoleccion de Datos)
 ***
 
 ## INCORPORACIÓN DE DATOS
-[Requerimientos](Requerimientos)
+[Incorporación de Datos](Incorporación de Datos)
 ***
 
