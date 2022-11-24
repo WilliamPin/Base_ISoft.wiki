@@ -5,10 +5,10 @@
 ***
 
 ## RECOLECCIÓN DE DATOS
-[Recoleccion de Datos](Recoleccion de Datos)
+[RecoleccionDatos](Recoleccion de Datos)
 ***
 
 ## INCORPORACIÓN DE DATOS
-[Incorporación de Datos](Incorporación de Datos)
+[IncorporaciónDatos](Incorporación de Datos)
 ***
 
